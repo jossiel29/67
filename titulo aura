@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boletín Sin Filtros</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+            font-family: 'Arial', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        h1 {
+            font-size: 6rem;
+            font-weight: 900;
+            color: #000000;
+            text-shadow: 
+                0 0 20px rgba(255, 255, 255, 0.8),
+                0 0 40px rgba(100, 200, 255, 0.6),
+                0 0 60px rgba(0, 150, 255, 0.5),
+                0 0 100px rgba(0, 100, 255, 0.3);
+            letter-spacing: 3px;
+            animation: glow 3s ease-in-out infinite;
+        }
+
+        @keyframes glow {
+            0%, 100% {
+                text-shadow: 
+                    0 0 20px rgba(255, 255, 255, 0.8),
+                    0 0 40px rgba(100, 200, 255, 0.6),
+                    0 0 60px rgba(0, 150, 255, 0.5),
+                    0 0 100px rgba(0, 100, 255, 0.3);
+            }
+            50% {
+                text-shadow: 
+                    0 0 30px rgba(255, 255, 255, 1),
+                    0 0 60px rgba(100, 200, 255, 0.8),
+                    0 0 90px rgba(0, 150, 255, 0.7),
+                    0 0 150px rgba(0, 100, 255, 0.5);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>BOLETÍN SIN FILTROS</h1>
+</body>
+</html>
